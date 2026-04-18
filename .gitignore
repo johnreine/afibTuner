@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Logs (don't commit session data)
+OximeterInterfacing/logs/
+
+# Flutter / Dart
+oximeter_monitor/.dart_tool/
+oximeter_monitor/.flutter-plugins
+oximeter_monitor/.flutter-plugins-dependencies
+oximeter_monitor/.packages
+oximeter_monitor/build/
+oximeter_monitor/pubspec.lock
+oximeter_monitor/ios/Pods/
+oximeter_monitor/ios/.symlinks/
+oximeter_monitor/ios/Flutter/Flutter.framework
+oximeter_monitor/ios/Flutter/Flutter.podspec
+oximeter_monitor/ios/Runner.xcworkspace/xcshareddata/
+oximeter_monitor/ios/Runner/GeneratedPluginRegistrant.*
+
+# macOS
+.DS_Store

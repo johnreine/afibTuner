@@ -1,0 +1,25 @@
+2025_04_15_TedBrainard_PulseProject.txt
+
+
+Ted is a 94 year old man I am doing hourly contract work for.  He wants me to hack into a wireless bluetooth oximiter and get as high a sampling rate of the pulse as it can send.  
+
+I purchased a PC-60F as that was hackable.
+
+Another instance of Claude found the following:
+
+**Viatom/PC-60F:**
+
+1. **Web Bluetooth implementation:** `https://anaesthetics.app/blog/posts/2020/bluetooth/` — has the full reverse-engineered packet parsing
+2. **Nordic UART Service UUID:** `6e400001-b5a3-f393-e0a9-e50e24dcca9e` (service), TX characteristic is `6e400003-...`
+3. **Wellue/Viatom Python streaming:** `https://github.com/tonyfu97/Pulse-Ox-BLE` — uses `pygatt` with LSL streaming, same Nordic UART protocol family
+
+**Quick way to grab them all from your terminal:**
+
+bash
+
+`mkdir ~/pulse-ox-drivers && cd ~/pulse-ox-drivers
+git clone https://github.com/zh2x/BCI_Protocol.git
+git clone https://github.com/adafruit/Adafruit_CircuitPython_BLE_BerryMed_Pulse_Oximeter.git
+git clone https://github.com/ehborisov/BerryMed-Pulse-Oximeter-tool.git
+git clone https://github.com/tonyfu97/Pulse-Ox-BLE.git`
+
